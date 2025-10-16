@@ -1,0 +1,93 @@
+auditorias;au_id;int(10) unsigned;NULL
+auditorias;au_data;datetime;NULL
+auditorias;au_local;varchar(50);NULL
+auditorias;usu_id;int(10) unsigned;NULL
+auditorias;au_text;text;NULL
+auditorias;usua_nome;varchar(80);NULL
+coletas;col_id;int(10) unsigned;NULL
+coletas;col_img;text;NULL
+coletas;col_nome;varchar(255);NULL
+coletas;col_data_cad;datetime;NULL
+coletas;usu_id;int(10) unsigned;NULL
+coletas;pes_id;int(10) unsigned;NULL
+concurso_usuario;cosu_id;int(10) unsigned;NULL
+concurso_usuario;usu_id;int(10) unsigned;NULL
+concurso_usuario;con_id;int(10) unsigned;NULL
+concursos;con_id;int(10) unsigned;NULL
+concursos;con_nome;varchar(255);NULL
+concursos;con_ano;int(4) unsigned;NULL
+concursos;con_data_cad;datetime;NULL
+concursos;est_isn;int(11) unsigned;NULL
+concursos;loc_isn;int(11) unsigned;NULL
+grupos;gru_id;int(10) unsigned;NULL
+grupos;con_id;int(10) unsigned;NULL
+grupos;gru_nome;varchar(80);NULL
+grupos;gru_data_cad;datetime;NULL
+locais;loca_id;int(10) unsigned;NULL
+locais;loca_end;varchar(255);NULL
+locais;est_isn;int(11) unsigned;NULL
+locais;loc_isn;int(11) unsigned;NULL
+locais;bai_isn;int(11) unsigned;NULL
+locais;loca_ini;int(4) unsigned;NULL
+locais;loca_fim;int(4) unsigned;NULL
+locais;loca_nome;varchar(80);NULL
+locais;loca_tipo;tinyint(1) unsigned;1
+locais;pes_id;int(10) unsigned;NULL
+locais;usu_id;int(10) unsigned;NULL
+locais;loca_data_cad;datetime;NULL
+perguntas;per_id;int(10) unsigned;NULL
+perguntas;per_pergunta;text;NULL
+perguntas;per_opcoes;tinyint(1) unsigned;0
+perguntas;per_quant_resp;tinyint(2) unsigned;3
+perguntas;con_id;int(10) unsigned;NULL
+perguntas;loca_tipo;tinyint(1) unsigned;1
+perguntas_opcoes;pero_id;int(10) unsigned;NULL
+perguntas_opcoes;per_id;int(10) unsigned;NULL
+perguntas_opcoes;pero_op;varchar(255);NULL
+pessoas;pes_id;int(10) unsigned;NULL
+pessoas;pes_nome;varchar(80);NULL
+pessoas;pes_cpf;varchar(20);NULL
+pessoas;pes_mae;varchar(80);NULL
+pessoas;pes_pai;varchar(80);NULL
+pessoas;pes_data_cad;datetime;NULL
+pessoas;est_isn;int(11) unsigned;NULL
+pessoas;loc_isn;int(11) unsigned;NULL
+pessoas;gru_id;int(10) unsigned;NULL
+pessoas;pes_nasc;date;NULL
+pessoas;pes_envelope;varchar(45);NULL
+pessoas;pes_matricula;varchar(45);NULL
+pessoas;usu_id;int(10) unsigned;NULL
+pessoas;con_id;int(10) unsigned;NULL
+pessoas;pes_rela;text;NULL
+pessoas;pes_foto;text;NULL
+pessoas;usu_id_ocupa;int(10) unsigned;NULL
+pessoas;pes_rela_final;tinyint(1) unsigned;0
+pessoas;pes_rg;varchar(45);NULL
+respostas;resp_id;int(10) unsigned;NULL
+respostas;pes_id;int(10) unsigned;NULL
+respostas;per_id;int(10) unsigned;NULL
+respostas;resp_resp;text;NULL
+respostas;resp_ordem;tinyint(2) unsigned;1
+respostas;pero_id;int(10) unsigned;NULL
+respostas;loca_id;int(10) unsigned;NULL
+respostas;usu_id;int(10) unsigned;NULL
+tab_bai;BAI_ISN;int(11);NULL
+tab_bai;LOC_ISN;int(11);NULL
+tab_bai;BAI_NOM_ABR;char(30);NULL
+tab_bai;BAI_NOM_EXT;char(60);NULL
+tab_est;EST_ISN;int(11);NULL
+tab_est;EST_SIG;char(2);NULL
+tab_est;EST_NOM;char(64);NULL
+tab_loc;LOC_ISN;int(11);NULL
+tab_loc;EST_ISN;int(11);NULL
+tab_loc;LOC_NOM;char(64);NULL
+tab_loc;LOC_NUM_CEP;int(11);NULL
+tab_loc;LOC_TIP_CEP;smallint(6);NULL
+usuarios;usu_id;int(10) unsigned;NULL
+usuarios;usu_nome;varchar(80);NULL
+usuarios;usu_login;varchar(45);NULL
+usuarios;usu_senha;text;NULL
+usuarios;usu_nivel;tinyint(1) unsigned;0
+usuarios;usu_cargo;varchar(45);NULL
+usuarios;usu_mat;varchar(45);NULL
+usuarios;usu_token;text;NULL

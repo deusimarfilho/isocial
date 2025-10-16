@@ -1,0 +1,12 @@
+1 - Query de pessoas com coleta e quantidade de coletas
+SELECT pes.pes_id, pes.pes_nome,pes.pes_matricula,pes.pes_cpf,gru.gru_nome, COUNT(col.col_id) as coletas FROM pessoas pes
+inner join coletas col on pes.pes_id = col.pes_id
+left join grupos gru on pes.gru_id = gru.gru_id
+where pes.con_id = 15 group by pes.pes_id order by pes.pes_nome asc
+
+2 - Query pessoas por coletas quiz, com coleta ou sem
+SELECT pes.pes_id, pes.pes_nome,pes.pes_matricula,pes.pes_cpf,gru.gru_nome, COUNT(col.col_id) as coletas,IF(COUNT(col.col_id)>1,'SIM','NAO') QUIZ FROM pessoas pes
+left join coletas col on pes.pes_id = col.pes_id
+left join grupos gru on pes.gru_id = gru.gru_id
+where pes.con_id = 15 and date(pes.pes_data_cad) >= '2022-04-01'
+group by pes.pes_id order by pes.pes_nome asc
